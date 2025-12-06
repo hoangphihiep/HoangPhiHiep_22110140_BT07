@@ -1,0 +1,25 @@
+.cart-card {
+  background: white;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.cart-card--hoverable:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+  border-color: #d9d9d9;
+}
+
+.cart-card-title {
+  font-size: 16px;
+  font-weight: 600;
+  padding: 16px 20px;
+  border-bottom: 1px solid #f0f0f0;
+  color: #262626;
+}
+
+.cart-card-body {
+  padding: 20px;
+}
